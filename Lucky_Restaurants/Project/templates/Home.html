@@ -1,5 +1,215 @@
-{%extends 'base.html' %}
-{%block title%}Home page{%endblock title%}
+{% extends 'base.html' %}
+{% load static %}
 
+{% block title %}
+Lucky Restaurant
+{% endblock title %}
+
+{% block style %}
+<link rel="stylesheet" href="{% static 'Styles/Home.css' %}">
+{% endblock style %}
 {%block body%}
+<section class="hero">
+
+    <span class="border-line"></span>
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+            <h1>Delicious Food</h1>
+
+            <p>
+                "Food is not just eating energy. It's an experience.
+                Every meal tells a story, every flavor creates a memory,
+                and every bite brings happiness."
+            </p>
+
+            <button>
+                <i class="fas fa-utensils"></i>
+                Explore Menu
+            </button>
+        </div>
+
+        <div class="image-wrapper">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800" alt="food image">
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="features-section py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="text-white fw-bold">Why Choose Us</h2>
+            <p class="text-light">
+                Experience quality, taste, and service like never before.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="flip-card">
+
+                    <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Fresh Ingredients</h4>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <h4>Fresh Ingredients</h4>
+                            <p>
+                                We carefully select farm-fresh ingredients
+                                to ensure healthy and delicious meals.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="flip-card">
+
+                    <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                            <i class="fas fa-utensils"></i>
+                            <h4>Expert Chefs</h4>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <h4>Expert Chefs</h4>
+                            <p>
+                                Our professional chefs create
+                                world-class dishes with passion.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="flip-card">
+
+                    <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                            <i class="fas fa-truck"></i>
+                            <h4>Fast Delivery</h4>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <h4>Fast Delivery</h4>
+                            <p>
+                                Quick delivery service ensuring
+                                hot and fresh food at your doorstep.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="flip-card">
+
+                    <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                            <i class="fas fa-award"></i>
+                            <h4>Premium Quality</h4>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <h4>Premium Quality</h4>
+                            <p>
+                                Every dish is prepared with
+                                top-quality ingredients and care.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="flip-card">
+
+                    <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Hygienic Kitchen</h4>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <h4>Hygienic Kitchen</h4>
+                            <p>
+                                We follow strict hygiene and
+                                food safety standards.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="flip-card">
+
+                    <div class="flip-card-inner">
+
+                        <div class="flip-card-front">
+                            <i class="fas fa-headset"></i>
+                            <h4>24/7 Support</h4>
+                        </div>
+
+                        <div class="flip-card-back">
+                            <h4>24/7 Support</h4>
+                            <p>
+                                Our support team is available
+                                anytime to assist customers.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 {%endblock body%}

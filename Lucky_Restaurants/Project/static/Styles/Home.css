@@ -1,0 +1,323 @@
+  * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: linear-gradient(135deg,
+                #0f172a 0%,
+                #111827 50%,
+                #14532d 100%);
+        min-height: 100vh;
+        color: white;
+    }
+
+    .hero {
+        width: 100%;
+        height: 500px;
+        position: relative;
+        overflow: hidden;
+
+        background:
+            linear-gradient(rgba(0, 0, 0, 0.6),
+                rgba(0, 0, 0, 0.6)),
+            url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600");
+
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+
+        border-radius: 20px;
+
+        box-shadow:
+            0 0 10px #ff9800,
+            0 0 20px #ff9800,
+            0 0 30px #ff9800,
+            0 0 50px #ff9800;
+
+        animation: heroGlow 2s ease-in-out infinite alternate;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 50px;
+    }
+
+    .border-line {
+        position: absolute;
+        width: 220px;
+        height: 6px;
+        border-radius: 20px;
+        z-index: 10;
+
+        background: linear-gradient(90deg,
+                transparent,
+                #22c55e,
+                #ffffff,
+                #22c55e,
+                transparent);
+
+        box-shadow:
+            0 0 10px #22c55e,
+            0 0 20px #22c55e,
+            0 0 30px #22c55e;
+
+        animation: borderMove 2s linear infinite;
+    }
+
+    .hero-container {
+        width: 100%;
+        max-width: 1400px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 50%;
+        color: white;
+        z-index: 2;
+    }
+
+    .hero-content h1 {
+        font-size: 60px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content p {
+        font-size: 22px;
+        line-height: 1.8;
+        margin-bottom: 30px;
+    }
+
+    .hero-content button {
+        padding: 15px 35px;
+        border: none;
+        background: #ff9800;
+        color: white;
+        font-size: 18px;
+        border-radius: 50px;
+        cursor: pointer;
+        transition: 0.4s;
+    }
+
+    .hero-content button:hover {
+        background: #ff6f00;
+        transform: translateY(-5px);
+    }
+
+    .image-wrapper {
+        width: 470px;
+        height: 470px;
+        padding: 8px;
+        border-radius: 50%;
+
+        background: linear-gradient(135deg,
+                #0f172a 0%,
+                #111827 50%,
+                #14532d 100%);
+
+        animation: rotateImage 8s linear infinite;
+        z-index: 2;
+    }
+
+    .image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+        display: block;
+    }
+
+    @keyframes rotateImage {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    @keyframes borderMove {
+
+        0% {
+            top: 0;
+            left: 0;
+            width: 120px;
+            height: 6px;
+        }
+
+        25% {
+            top: 0;
+            left: calc(100% - 120px);
+            width: 120px;
+            height: 6px;
+        }
+
+        25.01% {
+            width: 6px;
+            height: 120px;
+            top: 0;
+            left: calc(100% - 6px);
+        }
+
+        50% {
+            width: 6px;
+            height: 120px;
+            top: calc(100% - 120px);
+            left: calc(100% - 6px);
+        }
+
+        50.01% {
+            width: 120px;
+            height: 6px;
+            top: calc(100% - 6px);
+            left: calc(100% - 120px);
+        }
+
+        75% {
+            width: 120px;
+            height: 6px;
+            top: calc(100% - 6px);
+            left: 0;
+        }
+
+        75.01% {
+            width: 6px;
+            height: 120px;
+            top: calc(100% - 120px);
+            left: 0;
+        }
+
+        100% {
+            width: 6px;
+            height: 120px;
+            top: 0;
+            left: 0;
+        }
+    }
+
+@media(max-width:768px){
+
+    .hero-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content{
+        width:100%;
+    }
+
+    .hero-content h1{
+        font-size:40px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .image-wrapper{
+        width:300px;
+        height:300px;
+    }
+}
+
+    .features-section {
+    padding: 100px 0;
+}
+
+.features-section h2 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.features-section p {
+    font-size: 18px;
+}
+
+.flip-card {
+    background: transparent;
+    width: 100%;
+    height: 300px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+
+    transition: transform .8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    backface-visibility: hidden;
+}
+
+.flip-card-front {
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,.1);
+
+    transition: .4s;
+}
+
+.flip-card-front:hover {
+    transform: translateY(-10px);
+}
+
+.flip-card-front i {
+    font-size: 70px;
+    color: #22c55e;
+    margin-bottom: 20px;
+}
+
+.flip-card-front h4 {
+    font-weight: 700;
+}
+
+.flip-card-back {
+    background: linear-gradient(
+        135deg,
+        #22c55e,
+        #16a34a
+    );
+
+    transform: rotateY(180deg);
+
+    text-align: center;
+}
+
+.flip-card-back h4 {
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.flip-card-back p {
+    line-height: 1.8;
+}
