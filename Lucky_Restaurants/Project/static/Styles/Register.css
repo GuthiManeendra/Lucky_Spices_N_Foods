@@ -1,0 +1,100 @@
+/* Page background */
+body {
+    background: linear-gradient(135deg,
+            #0f172a 0%,
+            #111827 50%,
+            #14532d 100%);
+    min-height: 100vh;
+    color: white;
+}
+/* Card styling */
+.card {
+    border: none;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+/* Card shadow enhancement */
+.card.shadow {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Brand text */
+.navbar-brand {
+    display: block;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #ff9800 !important;
+}
+
+/* Heading */
+h3.text-warning {
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Form inputs */
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+    outline: none;
+    background-color: #fff;
+}
+
+/* Focus effect */
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+}
+
+/* Labels */
+.form-label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Submit button */
+.btn-primary {
+    background: linear-gradient(135deg, #ff9800, #ffb74d);
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #fb8c00, #ffa726);
+    transform: translateY(-2px);
+}
+
+/* Login link */
+.already-account {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.already-account:hover {
+    color: #ff9800;
+    text-decoration: underline;
+}
+
+/* Responsive spacing */
+@media (max-width: 576px) {
+    .card-body {
+        padding: 20px;
+    }
+}

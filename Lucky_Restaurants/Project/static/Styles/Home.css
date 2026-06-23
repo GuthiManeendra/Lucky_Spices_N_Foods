@@ -226,21 +226,15 @@
     }
 }
 
-    .features-section {
-    padding: 100px 0;
-}
+  /* =========================
+   FEATURES SECTION
+========================= */
 
-.features-section h2 {
-    font-size: 50px;
-    font-weight: 700;
-}
-
-.features-section p {
-    font-size: 18px;
+.features-section {
+    padding: 80px 0;
 }
 
 .flip-card {
-    background: transparent;
     width: 100%;
     height: 300px;
     perspective: 1000px;
@@ -251,18 +245,31 @@
     height: 100%;
     position: relative;
 
-    transition: transform .8s;
     transform-style: preserve-3d;
+    transition: transform 0.8s ease;
+
+    border-radius: 20px;
+
+    /* Box Shadow */
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.35),
+        0 20px 45px rgba(0, 0, 0, 0.25);
+
+    overflow: hidden;
 }
 
 .flip-card:hover .flip-card-inner {
     transform: rotateY(180deg);
+
+    box-shadow:
+        0 0 15px rgba(34, 197, 94, 0.5),
+        0 0 30px rgba(34, 197, 94, 0.4),
+        0 15px 35px rgba(0, 0, 0, 0.4);
 }
 
 .flip-card-front,
 .flip-card-back {
     position: absolute;
-
     width: 100%;
     height: 100%;
 
@@ -278,35 +285,46 @@
     backface-visibility: hidden;
 }
 
+/* Front Side */
+
 .flip-card-front {
-    background: rgba(255,255,255,.08);
-    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.08);
 
-    border: 1px solid rgba(255,255,255,.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
 
-    transition: .4s;
-}
+    border: 1px solid rgba(255, 255, 255, 0.12);
 
-.flip-card-front:hover {
-    transform: translateY(-10px);
+    color: white;
 }
 
 .flip-card-front i {
-    font-size: 70px;
+    font-size: 65px;
     color: #22c55e;
+
     margin-bottom: 20px;
+
+    text-shadow:
+        0 0 10px rgba(34, 197, 94, 0.6),
+        0 0 20px rgba(34, 197, 94, 0.4);
 }
 
 .flip-card-front h4 {
+    font-size: 24px;
     font-weight: 700;
+    text-align: center;
 }
+
+/* Back Side */
 
 .flip-card-back {
     background: linear-gradient(
         135deg,
         #22c55e,
-        #16a34a
+        #15803d
     );
+
+    color: white;
 
     transform: rotateY(180deg);
 
@@ -315,9 +333,34 @@
 
 .flip-card-back h4 {
     margin-bottom: 15px;
+    font-size: 24px;
     font-weight: 700;
 }
 
 .flip-card-back p {
+    margin: 0;
     line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .features-section {
+        padding: 60px 20px;
+    }
+
+    .flip-card {
+        height: 280px;
+    }
+
+    .flip-card-front h4,
+    .flip-card-back h4 {
+        font-size: 20px;
+    }
+
+    .flip-card-front i {
+        font-size: 55px;
+    }
 }
